@@ -1,0 +1,74 @@
+#include <stdio.h>
+
+int main(int argc, char *argv[])
+{
+    int location, 
+    transaction;
+    char delivery, process, ans;
+    float collection;
+    float totalCharges = 0.00;
+    float locationCharges;
+    
+    do 
+    {
+        printf("\t\t\t\t\t\t HIJK POSTAL SERVICES\n"); 
+        printf("\t\t\t\t\t\tROXAS BOULEVARD, MANILA\n");
+
+        printf("CHARGES:\n");
+        printf("1 - MANILA      175\n");
+        printf("2 - PASAY       150\n");
+        printf("3 - QUEZON      200\n");
+        printf("4 - TAGUIG      250\n");
+        printf("5 - MAKATI      275\n");
+
+        printf("LOCATION (CITY)               :");
+        scanf(" %d", &location);
+
+        if (location == 1) 
+        {
+        locationCharges = 175.0; // Manila
+        } 
+        else if (location == 2) 
+        {
+        locationCharges = 150.0; // Pasay
+        } 
+        else if (location == 3) 
+        {
+        locationCharges = 200.0; // Quezon
+        } 
+        else if (location == 4) 
+        {
+        locationCharges = 250.0; // Taguig
+        } else if (location == 5) 
+        {
+        locationCharges = 275.0; // Makati
+        } 
+        else 
+        {
+        printf("Invalid location. Please enter a number between 1 and 5.\n");
+        continue;
+        }
+
+        printf("EXPRESS DELIVERY (Y/N)?       :");
+        scanf(" %c", &delivery);
+
+        if (delivery == 'Y' || delivery == 'y')
+        {
+            totalCharges = locationCharges + 150.0;
+        }
+        printf("TOTAL CHARGES                 :%.2f\n", totalCharges);
+
+        transaction++;
+
+        printf("PROCESS ANOTHER(Y/N)?         :");
+        scanf(" %c", &process);
+
+    } while (ans == 'Y' || ans == 'y');
+
+    collection += totalCharges;
+    printf("\nTOTAL COLLECTION OF THE DAY    :%.2f", collection);
+    printf("\nTOTAL NO. OF TRANSACTION :     %d", totalTransactions);
+
+    printf("\nPROGRAMMER: CHRIS JOHN ALBERT C. BAGACINA");
+    return 0;
+}

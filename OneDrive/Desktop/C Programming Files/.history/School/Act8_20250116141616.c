@@ -1,0 +1,54 @@
+#include <stdio.h>
+
+void menu();
+void chargeComp();
+void solving();
+
+int accNumb, accType;
+char ans, accName;
+float presMet, prevMet, cons = 0, charges, results, basCharge, enviCharges, vat;
+
+int main()
+{
+    menu();
+    return 0;
+}
+
+void menu()
+{
+    printf("%-50s MAYNILAD WATER SERVICES INC\n", "");
+    
+    printf("ACCOUNT NAME                        : ");
+    scanf("%d", &accName)
+    printf("ACCOUNT NAME                        : ");
+    scanf("%s", accName)
+    printf("ACCOUNT TYPE                        : ");
+    scanf("%d", accType);
+    printf("PRESENT METER READING               : ");
+    scanf("%f", presMet);
+    printf("PREVIOUS METER READING              : ");
+    scanf("%f", prevMet);
+
+    cons = presMet - prevMet;
+    printf("CONSUMPTION (cu.m.)                 : ");
+}
+
+void chargeComp(){
+    if (accType == 1) {
+        charges = 17.75;
+    }
+    else if (accType == 2) {
+        charges = 24.75;
+    }
+}
+
+void solving()
+{
+    basCharge = charges * cons;
+    printf("\nBASIC CHARGE                      : %.2f", basCharge);
+
+    enviCharges = basCharge * 0.2;
+    vat = basCharge * 0.12;
+
+    printf("\nENVIRONMENTAL CHARGES             : %.2f", enviCharges)x`
+}

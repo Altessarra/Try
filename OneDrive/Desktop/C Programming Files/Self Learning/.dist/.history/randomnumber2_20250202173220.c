@@ -1,0 +1,37 @@
+#include <stdio.h>
+#include <stdlib.h>
+#include <math.h>
+
+
+int main()
+{
+    int MAX, MIN;
+    int guess;
+    int answer;
+
+    srand(time(0));
+
+    answer = (rand() % MAX) + MIN;
+
+    do
+    {
+        printf("Enter your Guessed Number: ");
+        scanf("%d", &guess);
+        if (guess > answer)
+        {
+            printf("Your Answer is too high!");
+            printf("Please try again.");
+        }
+        else if (guess < answer)
+        {
+            printf("Your Answer is too low!");
+            printf("Please try again.");
+        }
+        else
+        printf("")
+        
+        
+    } while (guess != answer);
+    
+
+}

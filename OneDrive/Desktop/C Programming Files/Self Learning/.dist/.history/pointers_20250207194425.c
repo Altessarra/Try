@@ -1,0 +1,19 @@
+#include <stdio.h>
+#include <ctype.h>
+
+int main()
+{
+    int age = 21;
+    int *pAge = &age;
+
+    printf("size of age: %d\n", sizeof(age));
+    printf("size of pAge: %p\n", sizeof(pAge));
+
+    printf("\naddress of age: %p\n", &age);
+    printf("value of pAge: %p\n", pAge);
+
+    printf("\nvalue of age: %d\n", age);
+    printf("value at stored address: %d\n", *pAge);
+
+    return 0;
+}

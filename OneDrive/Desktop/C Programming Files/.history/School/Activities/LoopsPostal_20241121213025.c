@@ -1,0 +1,53 @@
+#include <stdio.h>
+
+int main(int argc, char *argv[])
+{
+    int location, transaction;
+    char delivery, process, ans;
+    float collection, totalCharges;
+    float locationCharges[] = {175.0, 150.0, 200.0, 250.0, 275.0};
+
+    do 
+    {
+switch (location) {
+    case 1:
+        totalCharges = 175.0; // MANILA
+        break;
+        case 2:
+        totalCharges = 150.0; // PASAY
+        break;
+        case 3:
+        totalCharges = 200.0; // QUEZON
+        break;
+        case 4:
+        totalCharges = 250.0; // TAGUIG
+        break;
+        case 5:
+        totalCharges = 275.0; // MAKATI
+        break;
+        default:
+        printf("Invalid location. Please enter a number between 1 and 5.\n");
+        continue;
+
+        printf("EXPRESS DELIVERY (Y/N)?       :");
+        scanf(" %c", &delivery);
+
+        if (delivery == 'Y' || delivery == 'y')
+        {
+            totalCharges = collection + 150.0;
+        }
+        printf("TOTAL CHARGES                 :%.2f\n", totalCharges);
+
+        process++;
+
+        printf("PROCESS ANOTHER(Y/N)?         :");
+        scanf(" %c", &process);
+
+    } while (ans == 'Y' || ans == 'y');
+
+    printf("\nTOTAL COLLECTION OF THE DAY    :%.2lf", collection);
+    printf("\nTOTAL NO. OF TRANSACTION :     %d", transaction);
+
+    printf("\nPROGRAMMER: CHRIS JOHN ALBERT C. BAGACINA");
+    return 0;
+}
